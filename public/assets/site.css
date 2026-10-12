@@ -330,3 +330,21 @@ body.bare{background:var(--bg-2)}
 @keyframes np-fade{from{opacity:0}to{opacity:1}}
 @keyframes np-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.np-overlay,.np-card{animation:none}}
+
+/* 공지 팝업 여러 개 — 넓은 화면은 나란히, 좁은 화면은 하나씩 (닫으면 다음 것) */
+.np-overlay{flex-wrap:wrap;align-content:safe center;align-items:safe center;gap:18px;overflow-y:auto}  /* safe : 화면보다 길면 위가 잘리지 않게 */
+@media(max-width:899px){ .np-card + .np-card{display:none} }
+
+/* 사칭 전화 주의 팝업 */
+.np-warn .np-head{border-bottom-color:var(--warn)}
+.np-warn .np-badge{background:var(--warn)}
+.np-phones{display:grid;gap:8px;margin:0 0 14px}
+.np-phones a{display:block;padding:12px 10px;border-radius:10px;background:var(--blue-l);
+  border:1px solid #CFE0F2;color:var(--navy);font-size:24px;font-weight:800;letter-spacing:.03em;
+  font-variant-numeric:tabular-nums}
+.np-phones a:hover{text-decoration:none;border-color:var(--blue)}
+.np-alert{display:flex;align-items:flex-start;gap:10px;text-align:left;background:#FDECEC;
+  border:1px solid #F2C4C4;color:#8E1D24;border-radius:10px;padding:14px;font-size:16px;line-height:1.6}
+.np-mark{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;
+  margin-top:1px;border-radius:50%;background:var(--warn);color:#fff;font-weight:800;font-size:15px}
+.np-small{margin:14px 0 18px !important;font-size:14px !important;color:var(--ink-2) !important}
