@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlanB Loan 눌러 보기</title><meta name="claude:search" content="PlanB Loan 대부 중개 손님 대부업체 론ERP 관리자 시험 화면">
+<style>
+/*APP*/
+[hidden]{display:none!important}
+html,body{height:100%}
+body{display:grid;grid-template-rows:auto minmax(0,1fr);background:#e6ebf0;height:100dvh;color-scheme:light}
+.demo{background:#fff;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding:8px 16px}
+.demo h1{font-size:17px}.demo p{font-size:14px;color:var(--ink2)}
+.tabs{display:flex;gap:4px;margin-left:auto}
+.tabs button{position:relative;border:0;background:none;min-height:44px;padding:8px 14px;border-radius:6px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.tabs [aria-pressed=true]{background:var(--ink);color:#fff}
+.tabs .new::after{content:"";position:absolute;top:6px;right:5px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.stage{display:grid;min-height:0}
+.stage>[data-pane]{display:none;min-height:0;position:relative;transform:translateZ(0);background:#fff}
+.scroller{height:100%;overflow:auto;overscroll-behavior:contain}
+@media(max-width:999px){.stage>.on{display:block}.demo p{display:none}.demo h1{display:none}.tabs{margin:0;width:100%;justify-content:space-between}.tabs button{flex:1;padding:8px 4px}}
+@media(min-width:1000px){.stage{grid-template-columns:400px minmax(0,1fr);gap:16px;padding:16px}.stage>[data-pane=c]{display:block}.stage>.on{display:block}.tabs [data-side=c]{display:none}.stage>[data-pane]{border-radius:10px;overflow:hidden;box-shadow:0 1px 4px #12243a2e}.stage>[data-pane]:not([data-pane=c]){grid-column:2}}
+#e{display:grid;grid-template-columns:190px minmax(0,1fr);min-height:100%;background:#fff;container-type:inline-size;font-size:15px}
+#e aside{background:#23304e;color:#cbd5e0;padding:16px 0}
+#e aside b{display:block;color:#fff;padding:0 18px 16px;letter-spacing:.04em}
+#e aside span{display:block;padding:9px 18px}#e aside .now{background:#fff;color:#1a365d;font-weight:700}
+#e .page-header{padding:14px 30px;border-bottom:1px solid #e2e8f0}#e .page-header h1{font-size:18px}#e .page-header p{font-size:13px;color:#4a5568}
+#e .btn{min-height:42px;padding:8px 20px;border:0;border-radius:6px}#e .btn-primary{background:#2b6cb0}#e .btn-secondary{background:#e2e8f0;color:#2d3748}
+#e .pb-foot,#e .pb-connect{display:none}
+#e .pb-list b,#e .pb-list small{word-break:keep-all}
+.planb-alert{position:absolute;right:20px;bottom:20px;z-index:20;background:#1a365d;color:#fff;font-weight:700;padding:14px 18px;border-radius:8px;box-shadow:0 6px 20px #0004}
+@media(max-width:1250px){#e .pb-split{grid-template-columns:1fr}#e .pb-detail{border-left:0;border-top:1px solid #e2e8f0}}
+@media(max-width:999px){#e{grid-template-columns:minmax(0,1fr);align-content:start}#e aside{display:none}#e .pb-split>section{padding:16px 18px}#e .page-header{padding:14px 18px}}
+.wait-load{position:fixed;inset:0;display:grid;place-items:center;background:#fff;z-index:50}
+</style>
+<style>/*ERP*/</style></head>
+<body><header class="demo"><h1>PlanB Loan 눌러 보기</h1><p>이름, 업체, 서류는 모두 예시이고 새로 고치면 처음으로 돌아갑니다.</p>
+<nav class="tabs" aria-label="보는 사람"><button data-side="c">손님</button><button data-side="e">론ERP</button><button data-side="p">대부업체</button><button data-side="a">관리자</button></nav></header>
+<main class="stage"><section data-pane="c" aria-label="손님 화면"><div class="scroller"><div id="c"></div></div></section>
+<section data-pane="e" aria-label="론ERP 화면"><div class="scroller"><div id="e"><aside><b>LOAN ERP</b><span>고객관리</span><span>여신관리</span><span class="now">중개 신청함</span><span>채권관리</span><span>수납관리</span><span>회계관리</span></aside><div><!--ERP--></div></div></div><div class="planb-alert" role="status" hidden><span></span></div></section>
+<section data-pane="p" aria-label="대부업체 화면"><div class="scroller"><div id="p"></div></div></section>
+<section data-pane="a" aria-label="관리자 화면"><div class="scroller"><div id="a"></div></div></section></main>
+<div class="wait-load">화면을 준비하고 있습니다</div>
+<script type="module">/*JS*/</script></body></html>

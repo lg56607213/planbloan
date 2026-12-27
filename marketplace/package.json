@@ -1,0 +1,13 @@
+{
+  "name": "planb-loan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "wrangler dev",
+    "db:local": "wrangler d1 migrations apply planb-loan --local",
+    "demo": "node demo/build.mjs"
+  },
+  "devDependencies": { "wrangler": "4.155.0" }
+}
